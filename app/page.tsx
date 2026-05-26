@@ -763,7 +763,7 @@ export default function EventHubKampus() {
     };
 
     try {
-      const response = await fetch("/app/api/gemini/chat", {
+      const response = await fetch("/api/gemini/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
