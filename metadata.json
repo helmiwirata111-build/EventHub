@@ -1,0 +1,6 @@
+{
+  "name": "EventHub Kampus",
+  "description": "Campus event coordination platform featuring task management, approval flows, event discovery, and an embedded AI coordinator assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
